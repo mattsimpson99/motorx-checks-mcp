@@ -1,0 +1,11 @@
+{
+  "name": "motorx-checks",
+  "displayName": "Motor X Checks",
+  "version": "0.1.0",
+  "description": "MOT history, expected costs from the latest test, a max-bid calculation, and dealer checks for UK car dealers.",
+  "author": {
+    "name": "Motor X Ltd"
+  },
+  "license": "MIT",
+  "keywords": ["mot", "dealers", "uk"]
+}

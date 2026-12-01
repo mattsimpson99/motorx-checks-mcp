@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "uk.co.motorxchecks/checks",
+  "title": "Motor X Checks",
+  "description": "MOT history, expected costs, a max bid calculation and dealer checks.",
+  "version": "0.1.0",
+  "websiteUrl": "https://motorxchecks.co.uk",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.motorxchecks.co.uk"
+    }
+  ]
+}
